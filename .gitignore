@@ -39,3 +39,7 @@
 
 # debug information files
 *.dwo
+
+# misc
+__pycache__/
+.pytest_cache
