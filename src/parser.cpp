@@ -1,5 +1,5 @@
 #include "parser.h"
-#include <string.h>
+#include <string>
 
 namespace StringUtils
 {

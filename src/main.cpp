@@ -1,13 +1,15 @@
 #include <iostream>
-#include <string.h>
+#include <string>
 #include "parser.h"
 
 int main()
 {
     std::string fullName;
+    std::cout << "Enter full name (first and last): ";
     std::getline(std::cin, fullName);
 
     std::string email;
+    std::cout << "Enter email: ";
     std::getline(std::cin, email);
 
     std::string* firstName = new std::string();

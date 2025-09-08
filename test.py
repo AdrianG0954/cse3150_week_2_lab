@@ -18,10 +18,14 @@ def run_parser(full_name, email):
 
     # Parse the output to find the key-value pairs
     output_data = {}
+    from pprint import pprint
+    pprint(result.stdout.strip().splitlines())
+    keys = ("First Name", "Last Name", "Username")
+    key_index = 0
     for line in result.stdout.strip().splitlines():
         if ":" in line:
-            key, value = line.split(":", 1)
-            output_data[key.strip()] = value.strip()
+            output_data[keys[key_index]] = line.strip().split()[-1]
+            key_index += 1
 
     return output_data
 
