@@ -12,8 +12,8 @@ int main()
     std::cout << "Enter email: ";
     std::getline(std::cin, email);
 
-    std::string* firstName = new std::string();
-    std::string* lastName = new std::string();
+    std::string *firstName = new std::string();
+    std::string *lastName = new std::string();
     StringUtils::parseName(fullName, firstName, lastName);
     std::string username = StringUtils::getUsername(email);
 
@@ -21,8 +21,7 @@ int main()
     std::cout << "Last Name: " << *lastName << std::endl;
     std::cout << "Username: " << username << std::endl;
 
-
     delete firstName;
-    delete lastName;    
+    delete lastName;
     return 0;
 }
